@@ -1,0 +1,17 @@
+<!-- أضف هذا لجعل التطبيق يبدو حقيقياً -->
+<button onclick="openAppPicker()" class="button">
+    📱 اختر تطبيق من جهازك
+</button>
+
+<script>
+function openAppPicker() {
+    // هذا سيفتح منتقي التطبيقات الأصلي للأندرويد
+    if (typeof Android !== 'undefined' && Android.openAppPicker) {
+        Android.openAppPicker();
+    } else {
+        // محاكاة
+        alert("في التطبيق الحقيقي، ستفتح قائمة تطبيقات جهازك");
+        showMockApps();
+    }
+}
+</script>
